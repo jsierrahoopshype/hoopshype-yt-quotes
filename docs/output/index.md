@@ -1,5 +1,6 @@
 # HoopsHype YouTube quotes — index
 
+- [2026-12-12](2026-12-12/digest.md)
 - [2026-12-11](2026-12-11/digest.md)
 - [2026-12-10](2026-12-10/digest.md)
 - [2026-12-09](2026-12-09/digest.md)
