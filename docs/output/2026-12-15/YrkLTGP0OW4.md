@@ -1,0 +1,53 @@
+# Draymond Green on Cavs’ James Harden Problem, Lakers TV Deal Collapse & Steph Curry's MVP Case — *The Draymond Green Show*
+
+Source: https://www.youtube.com/watch?v=YrkLTGP0OW4
+
+_Speakers identified: Draymond Green_
+
+**1. Draymond Green — "Steph Curry is playing at a level that puts him in the MVP conversation at 38 years old." — Steph Curry is playing at an MVP level this season** [03:43](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=223s)
+
+Draymond Green: "Steph was incredible again, finishing with 40. On the season, he is averaging 29 on 52% from the field, 48% from three, with a 73.5% true shooting percentage. Unheard of. I saw a stat that I think Steph is top 10 for sure in true shooting percentages, and everyone who is on there is a center except two power forwards. That just shows you the dominance and greatness that **Steph Curry** is and provides. He has not played enough games and it is still early in the season, but **Steph Curry** plays 65 games, the Dubs make the playoffs, he has got to be in the MVP conversation. He is playing at a level better than when he won unanimous MVP in 2016. That is the type of level that he is playing at at 38 years old. This is just something we have never seen before."
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=223s
+
+**2. Draymond Green — "Cedric Coward is starting to explore that mid-range a bit, which I think is going to allow him." — Cedric Coward is showing potential as a top scoring threat** [06:26](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=386s)
+
+Draymond Green: "I spoke about **Cedric Coward** before. I told you all before I see a **Kawhi Leonard** type upside with him. With **Cam Boozer** out, he has become their top scoring threat. He had a career-high 44 points. He has continued to get better with the ball. And what I mean better with the ball is ball handling and playmaking, creating some things for himself, getting into the mid-range. I always tell you all, all great scorers can get to the mid-range. And if you cannot get to the mid-range, it gets tricky. If it is just three or a layup, it gets tough because sometimes that mid-range is the shot that need to be taken and great scorers take that shot whenever it is there and they knock it down. What I have seen from **Cedric Coward** is he is starting to explore that mid-range a bit, which I think is going to allow him to become a better scorer."
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=386s
+
+**3. Draymond Green — "Ryan Rollins and PJ Washington got into a scuffle, both guys were ejected." — Draymond Green discusses the recent on-court fight between Ryan Rollins and PJ Washington** [11:10](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=670s)
+
+Draymond Green: "There is another fight in the NBA. **Ryan Rollins** and **PJ Washington** got into a scuffle, both guys were ejected. My thoughts on this were such: PJ, you cannot get hemmed up by a young fellow. I am not going to call Ryan the little fellow because that is my young dog and I have love, nothing but love. But Ryan is a point guard, a little fellow. You cannot get hemmed up by a young fellow. PJ, you know PJ be on that on that with people now. This is the problem in the NBA. I would not be surprised if somebody tried PJ soon. And the reason I would not be surprised is because he kind of went down, he charged the young fellow and then ended up in the first row with the patrons. It is hard to come back from that because the next guy now they are going to see you and they are going to be like, oh, I can put him down because I just saw point guard little fellow **Ryan Rollins** putting him down."
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=670s
+
+**4. Draymond Green — "The Nets traded Michael Porter Jr., two first-round picks and three second-round picks to the Pelicans." — Draymond Green analyzes the Pelicans and Nets trade involving Michael Porter Jr.** [15:34](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=934s)
+
+Draymond Green: "The Nets traded **Michael Porter Jr.**, two first-round picks and three second-round picks to the Pelicans for **Trey Murphy** and **Jordan Poole**. The Pelicans are acquiring a 2026 Knicks first that is top 16 protected, a 2029 Rockets, Suns, or Mavericks least favorable first in that deal from Brooklyn, and then three second-round picks. Second-round picks have been at a premium over the last few years with the salary cap. You get cheaper rookies and you can try to avoid that second apron. Remember we talked about that hard cap all the time. There is another byproduct of the hard cap, second-round picks being more valuable. Well, that top 16 protected pick, I think when you look at the New Orleans Pelicans, they traded a couple firsts, they traded that Indiana first which would have been a top pick, that the trade with Atlanta to move up in the draft and get **Derek Queen**, and they got rid of a lot of their draft capital. So I look at this move as, yeah, they got **Michael Porter Jr.**, but it is the picks that they need back. A team that has been struggling, they need to get assets back."
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=934s
+
+**5. Draymond Green — "The Cavs recently benched previously acquired nugget Payton Watson in favor of Malik Thomas." — Draymond Green questions the Cavaliers' decision to trade for Malik Thomas** [20:58](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1258s)
+
+Draymond Green: "The Cavs recently benched previously acquired nugget **Payton Watson** in favor of **Malik Thomas**, which I must say I was a little shocked by that move. I was a little shocked by the move because the role that **Payton Watson** plays there, I do not see **Malik Thomas** playing that role. You are talking a wing defender, a guy who is going to guard the best wing player. I did not know **Malik Thomas** to be that guy. And to me, it seems like a move that the Cavs are making that is an NBA move. What do I mean by that? NBA salaries protect people. And when you look at NBA salaries, it is hard to bench certain guys. So if you look at **Payton Watson**, **Payton Watson** makes the least in their starting lineup. First one to go if it is not working. First one to get benched if it is not working. And so when I look at that move, that is something like, yo, we are trying to inject some life into this group. If you take **Jared Allen** out of the lineup, does the trade value drop? Evan Mobley is a guy they are paying the mega max, super max, whatever he is getting. Not him. Same for **Donovan Mitchell**. **James Harden** is your point guard, future Hall of Famer. You cannot bench him. And so **Payton Watson** is the odd man out, and that is just the way that is just the way it goes."
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1258s
+
+**6. Draymond Green — "I cannot jump on that bandwagon that Jokic is burnt out." — Draymond Green dismisses rumors that Nikola Jokic is burnt out** [25:55](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1555s)
+
+Draymond Green: "A lot of pundits have discussed the Nuggets coach **David Adelman** being on the hot seat and they say Jokic is burnt out. I cannot jump on that bandwagon that Jokic is burnt out. I think **David Adelman** may be on the hot seat, Jokic may be upset, he may not love how things is going, but burnt out? I am not rolling. I am not rolling with that at all. That is just I and playing against him, I know how good he is. That is not what I can roll with. We will have to see how it plays out. I know the depth of that team has been an issue for years. I think when you look at their roster, the depth is still an issue. And you know, I do not know how teams expect to compete and you do not have depth. The great teams in the NBA, you have to have depth. And right now that Nuggets team, the same issue that they have been facing for years with the depth is something that they are still facing. And it is hard to overcome that. You know, and the frustration starts to build. Ultimately, I am not sure what happened. Did **David Adelman** get ousted with the way that they ousted **Mike Malone**? I do not know that that is going to happen that fast and that you know, your mid-season move again. Like that is just not doesn't look good for the GM of the team."
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1555s
+
+**7. Draymond Green — "Spectrum SportsNet is stopping its $200 million annual payments to the Lakers." — The Lakers' TV deal collapse could impact their future** [28:05](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1685s)
+
+Draymond Green: "Spectrum SportsNet is stopping its $200 million annual payments to the Lakers. Spectrum SportsNet informed the team on Monday that it will no longer be paying its rights fees for the rest of the 26-27 season. Another payment was supposed to come on the 31st of December. They will cease airing Lakers games at the end of the regular season despite being in contract running through 2031-2032. Now, this is interesting. The Lakers' agreement with Spectrum can be very crucial because it is a huge part of the team's revenue stream. And it is unclear with that announcement of now, does it complicate the sale of the Lakers? That sale is still not finalized and it has not been formally approved yet by the NBA. If you are **Bob Iger**, **Kushner**, you are taking I am sure they are going back to the drawing board like, hey, that $12 billion price tag with that $200 million coming off the table, with that $12 billion price tag, we need to re-agree at 10. That is a lot of money coming off the table. 2031-2032, that is $1.2 billion of revenue coming off the table. So if you are them, I am sure they are going back to the drawing board like, hey guys, we need how to talk because what we presume to be revenue is not anymore, right?"
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1685s
+
+**8. Draymond Green — "Would they still have made this move if LeBron James was on this team?" — Draymond Green doubts the Lakers would have made the TV deal move if LeBron James was still on the team** [30:21](https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1821s)
+
+Draymond Green: "Would they still have made this move if **LeBron James** was on this team? And I say no. The power of **LeBron James** is still alive and well. I do not think that happens if **LeBron James** was still on the Los Angeles Lakers. And for that, we can still we could see how much power LeBron still has. You look at the 76ers, most television games probably they have ever had. **LeBron James** is 41, about to be 42. He still holds a lot of power. Appreciate all y'all for tuning into the Draymond Green Show and until next time, deuces."
+
+https://www.youtube.com/watch?v=YrkLTGP0OW4&t=1821s
